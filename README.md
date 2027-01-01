@@ -2,9 +2,9 @@
 
 remember when you had to wait for a spot on the server? now you just wait for a file to open.
 
-## [download chatgpt (2023)](https://github.com/isthisben/2023/releases/download/v1.0/chatgpt-2023-mini.html)
+## [download chatgpt (2023)](https://huggingface.co/benbykovski/2023/resolve/main/chatgpt-2023.html?download=true)
 
-**mini · 4b · 1.89 gb** · the 9b download (3.75 gb) is pending.
+**9b · 3.75 gb** · [get mini instead (4b, 1.89 gb)](https://github.com/isthisben/2023/releases/download/v1.0/chatgpt-2023-mini.html)
 
 system requirements: a laptop and some patience. save the html file, open it in chrome and turn off wi-fi. you can type while it loads.
 
