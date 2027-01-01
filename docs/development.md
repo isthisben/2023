@@ -1,0 +1,11 @@
+# Development decisions
+
+The 9B-derived file is the main candidate. The smaller file is the phone-oriented comparison. Both are entirely standalone. To isolate file size and weight changes in the final table, use the same seven primary prompt policies for both. Freeze both plans before scoring either public evaluation split.
+
+## Decision rule recorded before confirmation
+
+1. Keep the 5-shot MMLU and 25-shot ARC direct instructions. Use the original three-shot short answer for DROP, five worked examples for GSM8K and zero demonstrations for HumanEval. The answer limits and grading rules are in the protocol.
+2. On WinoGrande, compare the ordinary prompt, scoring both answer orders with the same prompt, and presenting two filled-in sentences. On HellaSwag, compare the first ten training examples to ten examples spanning both source genres with the authentic-continuation instruction. Selection is based only on the 9B candidate's disjoint 128 training examples for each task. Choose the most correct on this confirmation sample. Break ties with the 64-example pilot, then prefer fewer passes, then the original prompt. All alternatives must use identical question IDs within a task. Report any extra inference cost and the ordinary first-view score when available. Model-size comparisons must keep the same settings.
+3. The 4B pilots explored an extra instruction paired with full cyclic order averaging. This added three passes on HellaSwag for one more correct answer in 64 training examples. On WinoGrande the change lost one answer. These variants do not enter the main decision rule. WinoGrande replication on the smaller file is a separate development check. A new task-specific adapter or built-in retrieval would require its own artifact and evaluation. Neither is included in these two builds.
+
+The 64-example and 128-example development samples use the deterministic ordering in the prompt generator. Remove demonstrations, duplicate sources and overlaps before taking the two parts. No public test score or within-sample stopping decision is used for model selection. Separate checks screen the actual 16,384-token calibration inputs of each build for identical 13-word fragments in public evaluation fields. This is a limited check of our own build and cannot establish the training history of the original model.

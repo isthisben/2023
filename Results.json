@@ -1,0 +1,846 @@
+{
+  "asOfUTC": "2027-01-01T11:28:20+00:00",
+  "supplement": null,
+  "reference": {
+    "model": "GPT-3.5",
+    "source": "OpenAI, GPT-4 Technical Report (March 2023), Table 2, page 7",
+    "url": "https://arxiv.org/pdf/2303.08774v1#page=7",
+    "publisherURL": "https://cdn.openai.com/papers/gpt-4.pdf#page=7",
+    "productContext": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+    "tasks": {
+      "mmlu": {
+        "name": "MMLU",
+        "count": 14042,
+        "shots": 5,
+        "baseline": 70.0,
+        "split": "test",
+        "metric": "accuracy"
+      },
+      "hella": {
+        "name": "HellaSwag",
+        "count": 10042,
+        "shots": 10,
+        "baseline": 85.5,
+        "split": "validation",
+        "metric": "accuracy"
+      },
+      "arc": {
+        "name": "ARC-Challenge",
+        "count": 1172,
+        "shots": 25,
+        "baseline": 85.2,
+        "split": "test",
+        "metric": "accuracy"
+      },
+      "wino": {
+        "name": "WinoGrande",
+        "count": 1267,
+        "shots": 5,
+        "baseline": 81.6,
+        "split": "validation",
+        "metric": "accuracy"
+      },
+      "human": {
+        "name": "HumanEval",
+        "count": 164,
+        "shots": 0,
+        "baseline": 48.1,
+        "split": "test",
+        "metric": "pass@1"
+      },
+      "drop": {
+        "name": "DROP",
+        "count": 9536,
+        "shots": 3,
+        "baseline": 64.1,
+        "split": "dev",
+        "metric": "F1 × 100"
+      },
+      "gsm": {
+        "name": "GSM8K",
+        "count": 1319,
+        "shots": 5,
+        "baseline": 57.1,
+        "split": "test",
+        "metric": "numeric accuracy"
+      }
+    }
+  },
+  "sourceLinks": {
+    "mmlu": "https://huggingface.co/datasets/cais/mmlu",
+    "hella": "https://huggingface.co/datasets/Rowan/hellaswag",
+    "arc": "https://huggingface.co/datasets/allenai/ai2_arc",
+    "wino": "https://huggingface.co/datasets/allenai/winogrande",
+    "human": "https://github.com/openai/human-eval",
+    "drop": "https://allenai.org/data/drop",
+    "gsm": "https://github.com/openai/grade-school-math"
+  },
+  "checkpoints": {
+    "4B": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "9B": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "verdict": "Pico Pro fits in one 3.75 GB HTML file and runs offline. On a Mac, it scored above GPT-3.5’s published March 2023 figures on six of seven benchmarks. WinoGrande was the loss, at 72.1% versus 81.6%. Four public splits were complete. MMLU and HellaSwag used 2,048 questions each, and DROP used 8,192. The comparison uses different prompts, ranks the offered letters on multiple choice and tests both WinoGrande answer orders. OpenAI used a private HellaSwag holdout, so its score and this public validation result are not directly comparable.",
+  "editions": {
+    "9B": {
+      "model": "9B",
+      "artifact": {
+        "file": "Pico-Pro-9B.html",
+        "fileBytes": 3746615796,
+        "fileSHA256": "f46365dc6a2a19856c55cdc00e21965eaabdcc100b27eee3eded88b3417e8172",
+        "model": "9B",
+        "decodedBytes": 4047289204,
+        "vocabulary": 81920,
+        "parameters": 7590654464,
+        "sourceRevision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+        "quantSHA256": "158eab5d129d1bee452652cffb6a345fedbf8091c0126f991c391ce59e38c244"
+      },
+      "protocolSHA": "47f0ce64c2c356df7aee4cf04c4825913e5c0fb8c082f17288f6dc83490990a2",
+      "results": {
+        "mmlu": {
+          "name": "MMLU",
+          "metric": "accuracy",
+          "split": "test",
+          "shots": 5,
+          "style": "direct",
+          "count": 2048,
+          "population": 14042,
+          "full": false,
+          "baseline": 70.0,
+          "score": 77.490234,
+          "display": 77.5,
+          "pointGap": 7.5,
+          "outcome": "win",
+          "sumOfCredits": 1587.0,
+          "approx95": [
+            75.8,
+            79.2
+          ],
+          "views": 2048,
+          "generated": 2048,
+          "thoughts": 0,
+          "seconds": 2040.968,
+          "diagnostics": {
+            "firstConstrainedCorrect": 1587,
+            "firstFreeCorrect": 1480,
+            "valid": 2048,
+            "validFree": 1899
+          },
+          "perItemSHA256": "00c84389684905339d38de23f2240c85ef806324599da1c9936506321bce0d0e",
+          "traceSHA": "7aeeb3ed1518bf2f8c5da0e39e2f21f549bfef997866325240cf96a6b77d0c20",
+          "prefixChecks": 15,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 2048
+        },
+        "hella": {
+          "name": "HellaSwag",
+          "metric": "accuracy",
+          "split": "validation",
+          "shots": 10,
+          "style": "balanced",
+          "count": 2048,
+          "population": 10042,
+          "full": false,
+          "baseline": 85.5,
+          "score": 86.425781,
+          "display": 86.4,
+          "pointGap": 0.9,
+          "outcome": "win",
+          "sumOfCredits": 1770.0,
+          "approx95": [
+            85.1,
+            87.7
+          ],
+          "views": 2048,
+          "generated": 2048,
+          "thoughts": 0,
+          "seconds": 2253.617,
+          "diagnostics": {
+            "firstConstrainedCorrect": 1770,
+            "firstFreeCorrect": 1770,
+            "valid": 2048,
+            "validFree": 2048
+          },
+          "perItemSHA256": "023f62bd90310aa25f6275448bf1014dd6eaa166c7eeff0a9cb2ca4f38231659",
+          "traceSHA": "38fb1331670650384d0d9a593e7436daa21dae84913432a1d693973afafa5cb5",
+          "prefixChecks": 15,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 2048
+        },
+        "arc": {
+          "name": "ARC-Challenge",
+          "metric": "accuracy",
+          "split": "test",
+          "shots": 25,
+          "style": "direct",
+          "count": 1172,
+          "population": 1172,
+          "full": true,
+          "baseline": 85.2,
+          "score": 94.368601,
+          "display": 94.4,
+          "pointGap": 9.2,
+          "outcome": "win",
+          "sumOfCredits": 1106.0,
+          "approx95": null,
+          "views": 1172,
+          "generated": 1172,
+          "thoughts": 0,
+          "seconds": 661.535,
+          "diagnostics": {
+            "firstConstrainedCorrect": 1106,
+            "firstFreeCorrect": 1106,
+            "valid": 1172,
+            "validFree": 1170
+          },
+          "perItemSHA256": "71f919c172158df2606290a72f87d5e64d9529f8b585cdc4c5ba536438e28482",
+          "traceSHA": "2f22997f04d66799cddef37370b2124ff3868ff3e3f24512915c00433543f172",
+          "prefixChecks": 11,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 1172
+        },
+        "wino": {
+          "name": "WinoGrande",
+          "metric": "accuracy",
+          "split": "validation",
+          "shots": 5,
+          "style": "swap",
+          "count": 1267,
+          "population": 1267,
+          "full": true,
+          "baseline": 81.6,
+          "score": 72.138911,
+          "display": 72.1,
+          "pointGap": -9.5,
+          "outcome": "loss",
+          "sumOfCredits": 914.0,
+          "approx95": null,
+          "views": 2534,
+          "generated": 2534,
+          "thoughts": 0,
+          "seconds": 734.954,
+          "diagnostics": {
+            "firstConstrainedCorrect": 860,
+            "firstFreeCorrect": 860,
+            "valid": 1267,
+            "validFree": 1267
+          },
+          "perItemSHA256": "5325c36dde18f4c2989794afbf79c1727e4e91b7a82f630ef9ca9fe52ecc7152",
+          "traceSHA": "3e86d5f23e340ae1cc142a6f15c482beac02d1682914dbe0195d85aa8adb4cf3",
+          "prefixChecks": 24,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 2534
+        },
+        "human": {
+          "name": "HumanEval",
+          "metric": "pass@1",
+          "split": "test",
+          "shots": 0,
+          "style": "standard",
+          "count": 164,
+          "population": 164,
+          "full": true,
+          "baseline": 48.1,
+          "score": 84.146341,
+          "display": 84.1,
+          "pointGap": 36.0,
+          "outcome": "win",
+          "sumOfCredits": 138.0,
+          "approx95": null,
+          "views": 164,
+          "generated": 40245,
+          "thoughts": 0,
+          "seconds": 827.88,
+          "diagnostics": {
+            "AssertionError": 24,
+            "IndentationError": 2,
+            "pass": 138
+          },
+          "perItemSHA256": "2d5c15a3e5f7ea50f4dc6eee7d0bc0ef6886cef4f0ae8dce0c386931cbad59a6",
+          "traceSHA": "140f0e664ebd38cb29caf85c3bc10dc7c1f965e136ad34b4367792a3d9435d13",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 768,
+          "atLimit": 6
+        },
+        "drop": {
+          "name": "DROP",
+          "metric": "F1 × 100",
+          "split": "dev",
+          "shots": 3,
+          "style": "direct",
+          "count": 8192,
+          "population": 9536,
+          "full": false,
+          "baseline": 64.1,
+          "score": 66.819336,
+          "display": 66.8,
+          "pointGap": 2.7,
+          "outcome": "win",
+          "sumOfCredits": 5473.84,
+          "approx95": [
+            66.5,
+            67.2
+          ],
+          "views": 8192,
+          "generated": 31856,
+          "thoughts": 0,
+          "seconds": 5718.61,
+          "diagnostics": {
+            "exactMatches": 5008,
+            "valid": 8192
+          },
+          "perItemSHA256": "548eb780b1d46578c0ebbc401bbcaff82676043a8ec8fae6dd3e472fd72d2c04",
+          "traceSHA": "572fd790b70e6a0de438e91e79bbf0d07fad82786abe6f9d64ac5af6f9b55cb8",
+          "prefixChecks": 42,
+          "worstPrefixDifference": 0,
+          "limit": 96,
+          "atLimit": 5
+        },
+        "gsm": {
+          "name": "GSM8K",
+          "metric": "numeric accuracy",
+          "split": "test",
+          "shots": 5,
+          "style": "standard",
+          "count": 1319,
+          "population": 1319,
+          "full": true,
+          "baseline": 57.1,
+          "score": 92.418499,
+          "display": 92.4,
+          "pointGap": 35.3,
+          "outcome": "win",
+          "sumOfCredits": 1219.0,
+          "approx95": null,
+          "views": 1319,
+          "generated": 149016,
+          "thoughts": 0,
+          "seconds": 3408.037,
+          "diagnostics": {
+            "flexibleLastNumberCorrect": 1219,
+            "markedNumericCorrect": 1219,
+            "validStrict": 1307
+          },
+          "perItemSHA256": "f19bda7c3117bb52ee04944ae9b88af575366180dfd71714e0a5f122b8e3b60a",
+          "traceSHA": "2429251973f8e9ce8ea04a675f8dd12375bcfce7e75501ca6a4f2d6c57bac12b",
+          "prefixChecks": 12,
+          "worstPrefixDifference": 0,
+          "limit": 512,
+          "atLimit": 12
+        }
+      },
+      "completed": 7,
+      "questions": 16210,
+      "fullSplits": 4,
+      "wins": 6,
+      "ties": 0,
+      "losses": 1
+    },
+    "4B": {
+      "model": "4B",
+      "artifact": {
+        "file": "Pico-Pro-4B.html",
+        "fileBytes": 1892767138,
+        "fileSHA256": "10e6ec95814b9a7311676dcf46a80c785137b75d364278597b754e281f3daf08",
+        "model": "4B",
+        "decodedBytes": 2041595316,
+        "vocabulary": 98304,
+        "parameters": 3821710336,
+        "sourceRevision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "quantSHA256": "8b9b6b9fff20df121e16b95754fc0c26b44929076f34fde025c28587f8921552"
+      },
+      "protocolSHA": "6e7230e94906ed1fa4b58240cc19a62d33424a9327cd2d830ad5c4587742b514",
+      "results": {
+        "mmlu": {
+          "name": "MMLU",
+          "metric": "accuracy",
+          "split": "test",
+          "shots": 5,
+          "style": "direct",
+          "count": 200,
+          "population": 14042,
+          "full": false,
+          "baseline": 70.0,
+          "score": 69.5,
+          "display": 69.5,
+          "pointGap": -0.5,
+          "outcome": "loss",
+          "sumOfCredits": 139.0,
+          "approx95": [
+            63.1,
+            75.9
+          ],
+          "views": 200,
+          "generated": 200,
+          "thoughts": 0,
+          "seconds": 143.942,
+          "diagnostics": {
+            "firstConstrainedCorrect": 139,
+            "firstFreeCorrect": 139,
+            "valid": 200,
+            "validFree": 199
+          },
+          "perItemSHA256": "6f264712a845bf145f2f54fcbc33061f89de7f09913fe3dcffca435d05b2ab21",
+          "traceSHA": "462e685d4ab31336165b66f7e60fb165ec4b759afa037c2cb86a051f907cfd33",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 200
+        },
+        "hella": {
+          "name": "HellaSwag",
+          "metric": "accuracy",
+          "split": "validation",
+          "shots": 10,
+          "style": "balanced",
+          "count": 200,
+          "population": 10042,
+          "full": false,
+          "baseline": 85.5,
+          "score": 74.5,
+          "display": 74.5,
+          "pointGap": -11.0,
+          "outcome": "loss",
+          "sumOfCredits": 149.0,
+          "approx95": [
+            68.5,
+            80.5
+          ],
+          "views": 200,
+          "generated": 200,
+          "thoughts": 0,
+          "seconds": 137.843,
+          "diagnostics": {
+            "firstConstrainedCorrect": 149,
+            "firstFreeCorrect": 149,
+            "valid": 200,
+            "validFree": 200
+          },
+          "perItemSHA256": "1cb123362be515bd6b8271328d6d5b978f20f905230121bf51eb4d4c9528085d",
+          "traceSHA": "a5f95ba3ed35f289e8b355fed566147278aa9b18f1df47a73a6aea151e8959c6",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 200
+        },
+        "arc": {
+          "name": "ARC-Challenge",
+          "metric": "accuracy",
+          "split": "test",
+          "shots": 25,
+          "style": "direct",
+          "count": 200,
+          "population": 1172,
+          "full": false,
+          "baseline": 85.2,
+          "score": 90.5,
+          "display": 90.5,
+          "pointGap": 5.3,
+          "outcome": "win",
+          "sumOfCredits": 181.0,
+          "approx95": [
+            86.8,
+            94.2
+          ],
+          "views": 200,
+          "generated": 200,
+          "thoughts": 0,
+          "seconds": 80.627,
+          "diagnostics": {
+            "firstConstrainedCorrect": 181,
+            "firstFreeCorrect": 181,
+            "valid": 200,
+            "validFree": 200
+          },
+          "perItemSHA256": "f5eccc20743db374b4bbee676eaea54a2ece093834477198a30471336168501d",
+          "traceSHA": "0dceff2f93c0a9cade90895ea5ad6bfbcd34a0b6197d9971b590a8dcc41898cf",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 200
+        },
+        "wino": {
+          "name": "WinoGrande",
+          "metric": "accuracy",
+          "split": "validation",
+          "shots": 5,
+          "style": "swap",
+          "count": 200,
+          "population": 1267,
+          "full": false,
+          "baseline": 81.6,
+          "score": 67.5,
+          "display": 67.5,
+          "pointGap": -14.1,
+          "outcome": "loss",
+          "sumOfCredits": 135.0,
+          "approx95": [
+            61.5,
+            73.5
+          ],
+          "views": 400,
+          "generated": 400,
+          "thoughts": 0,
+          "seconds": 60.795,
+          "diagnostics": {
+            "firstConstrainedCorrect": 130,
+            "firstFreeCorrect": 130,
+            "valid": 200,
+            "validFree": 200
+          },
+          "perItemSHA256": "94a909b9da514a2e64691aa05287cc021b4a80499bcfbd1b40fa18fe4ecbcd94",
+          "traceSHA": "5eb9d2d320a010acb271875c96f91984577f1ec96374dcc18eb96f760ac0dfb4",
+          "prefixChecks": 6,
+          "worstPrefixDifference": 0,
+          "limit": 1,
+          "atLimit": 400
+        },
+        "human": {
+          "name": "HumanEval",
+          "metric": "pass@1",
+          "split": "test",
+          "shots": 0,
+          "style": "standard",
+          "count": 164,
+          "population": 164,
+          "full": true,
+          "baseline": 48.1,
+          "score": 78.04878,
+          "display": 78.0,
+          "pointGap": 29.9,
+          "outcome": "win",
+          "sumOfCredits": 128.0,
+          "approx95": null,
+          "views": 164,
+          "generated": 27419,
+          "thoughts": 0,
+          "seconds": 353.15,
+          "diagnostics": {
+            "AssertionError": 34,
+            "IndexError": 1,
+            "SyntaxError": 1,
+            "pass": 128
+          },
+          "perItemSHA256": "ebd26a5ef8e609252b8a74587a4c2d4001aec6487c4086a9fa622e6f4bddf989",
+          "traceSHA": "a343275f897e2d5ac79108bf32f81322c468485de736f037d6c0a3d382a659c9",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 768,
+          "atLimit": 2
+        },
+        "drop": {
+          "name": "DROP",
+          "metric": "F1 × 100",
+          "split": "dev",
+          "shots": 3,
+          "style": "direct",
+          "count": 200,
+          "population": 9536,
+          "full": false,
+          "baseline": 64.1,
+          "score": 65.155,
+          "display": 65.2,
+          "pointGap": 1.1,
+          "outcome": "win",
+          "sumOfCredits": 130.31,
+          "approx95": [
+            58.9,
+            71.4
+          ],
+          "views": 200,
+          "generated": 790,
+          "thoughts": 0,
+          "seconds": 156.843,
+          "diagnostics": {
+            "exactMatches": 122,
+            "valid": 200
+          },
+          "perItemSHA256": "5e239b539b8a34346e607ee191e538f12f29d6daee81c53a9c763ea0d1dd1862",
+          "traceSHA": "30a0ff8a9595ab97198d804af576f2ef1cb50ee63843391ba6b1a356391f390a",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 96,
+          "atLimit": 0
+        },
+        "gsm": {
+          "name": "GSM8K",
+          "metric": "numeric accuracy",
+          "split": "test",
+          "shots": 5,
+          "style": "standard",
+          "count": 200,
+          "population": 1319,
+          "full": false,
+          "baseline": 57.1,
+          "score": 86.5,
+          "display": 86.5,
+          "pointGap": 29.4,
+          "outcome": "win",
+          "sumOfCredits": 173.0,
+          "approx95": [
+            82.1,
+            90.9
+          ],
+          "views": 200,
+          "generated": 21437,
+          "thoughts": 0,
+          "seconds": 302.989,
+          "diagnostics": {
+            "flexibleLastNumberCorrect": 174,
+            "markedNumericCorrect": 174,
+            "validStrict": 198
+          },
+          "perItemSHA256": "324f07d06eb5195f2ed9cf74acc4db7bd965800620abb2ff61f9cfa8a68c2cbf",
+          "traceSHA": "e220339048bf81693582989b436ada00d417c93ae42766bc03b997d846302e2a",
+          "prefixChecks": 3,
+          "worstPrefixDifference": 0,
+          "limit": 512,
+          "atLimit": 2
+        }
+      },
+      "completed": 7,
+      "questions": 1364,
+      "fullSplits": 1,
+      "wins": 4,
+      "ties": 0,
+      "losses": 3
+    }
+  },
+  "devices": {
+    "9B": {
+      "mac": {
+        "chrome": "159.0.8154.113",
+        "engine": "WebGPU",
+        "fileSHA": "f46365dc6a2a19856c55cdc00e21965eaabdcc100b27eee3eded88b3417e8172",
+        "gpuBufferBytes": 4250925072,
+        "greenhouse": {
+          "maxTPS": 57.974,
+          "medianFirstMs": 142.1,
+          "medianLoadMs": 33047.2,
+          "medianTPS": 57.924,
+          "minTPS": 57.751,
+          "prompt": "Explain the greenhouse effect in about 100 words.",
+          "runs": [
+            {
+              "decodeMs": 1974,
+              "firstMs": 142.1,
+              "loadMs": 32849,
+              "tokens": 115,
+              "tps": 57.75076
+            },
+            {
+              "decodeMs": 2069.9,
+              "firstMs": 142.3,
+              "loadMs": 33047.2,
+              "tokens": 121,
+              "tps": 57.973815
+            },
+            {
+              "decodeMs": 2106.2,
+              "firstMs": 141.8,
+              "loadMs": 33182.3,
+              "tokens": 123,
+              "tps": 57.924224
+            }
+          ]
+        },
+        "host": "Apple M5 Pro, 48 GiB",
+        "macOS": "26.5.2",
+        "moon": {
+          "maxTPS": 58.824,
+          "medianFirstMs": 110.9,
+          "medianLoadMs": 33047.2,
+          "medianTPS": 58.211,
+          "minTPS": 57.029,
+          "prompt": "Why does the Moon have phases? One short sentence.",
+          "runs": [
+            {
+              "decodeMs": 350.7,
+              "firstMs": 112.9,
+              "loadMs": 32849,
+              "tokens": 21,
+              "tps": 57.0288
+            },
+            {
+              "decodeMs": 323,
+              "firstMs": 110.7,
+              "loadMs": 33047.2,
+              "tokens": 20,
+              "tps": 58.823529
+            },
+            {
+              "decodeMs": 326.4,
+              "firstMs": 110.9,
+              "loadMs": 33182.3,
+              "tokens": 20,
+              "tps": 58.210784
+            }
+          ]
+        },
+        "offline": true,
+        "peakTreeBytes": 5606435976
+      },
+      "android": {
+        "device": {
+          "abi": "arm64-v8a",
+          "android": "17",
+          "api": "37",
+          "chrome": "versionName=145.0.7632.218",
+          "configuredMiB": 6144,
+          "density": "Physical density: 420",
+          "memory": "MemTotal:        6063736 kB",
+          "resolution": "Physical size: 1080x2400"
+        },
+        "emulated": true,
+        "engine": "wasm",
+        "fileSHA": "f46365dc6a2a19856c55cdc00e21965eaabdcc100b27eee3eded88b3417e8172",
+        "moon": {
+          "maxTPS": 4.205,
+          "medianFirstMs": 3871.6,
+          "medianLoadMs": 69646.3,
+          "medianTPS": 4.205,
+          "minTPS": 4.205,
+          "runs": [
+            {
+              "decodeMs": 4518.8,
+              "firstMs": 3871.6,
+              "loadMs": 69646.3,
+              "tokens": 20,
+              "tps": 4.204656
+            }
+          ]
+        },
+        "offline": true,
+        "peakPSSKiB": 4265312,
+        "prompt": "Why does the Moon have phases? One short sentence."
+      }
+    },
+    "4B": {
+      "mac": {
+        "chrome": "159.0.8154.113",
+        "engine": "WebGPU",
+        "fileSHA": "10e6ec95814b9a7311676dcf46a80c785137b75d364278597b754e281f3daf08",
+        "gpuBufferBytes": 2243394064,
+        "greenhouse": {
+          "maxTPS": 89.505,
+          "medianFirstMs": 80.6,
+          "medianLoadMs": 17273.9,
+          "medianTPS": 88.446,
+          "minTPS": 83.033,
+          "prompt": "Explain the greenhouse effect in about 100 words.",
+          "runs": [
+            {
+              "decodeMs": 1262.5,
+              "firstMs": 80.3,
+              "loadMs": 17370.8,
+              "tokens": 114,
+              "tps": 89.50495
+            },
+            {
+              "decodeMs": 1255,
+              "firstMs": 80.6,
+              "loadMs": 17226.3,
+              "tokens": 112,
+              "tps": 88.446215
+            },
+            {
+              "decodeMs": 1360.9,
+              "firstMs": 81.7,
+              "loadMs": 17273.9,
+              "tokens": 114,
+              "tps": 83.033287
+            }
+          ]
+        },
+        "host": "Apple M5 Pro, 48 GiB",
+        "macOS": "26.5.2",
+        "moon": {
+          "maxTPS": 87.51,
+          "medianFirstMs": 64.7,
+          "medianLoadMs": 17273.9,
+          "medianTPS": 87.407,
+          "minTPS": 87.336,
+          "prompt": "Why does the Moon have phases? One short sentence.",
+          "runs": [
+            {
+              "decodeMs": 206.1,
+              "firstMs": 64.7,
+              "loadMs": 17370.8,
+              "tokens": 19,
+              "tps": 87.336245
+            },
+            {
+              "decodeMs": 251.4,
+              "firstMs": 62.8,
+              "loadMs": 17226.3,
+              "tokens": 23,
+              "tps": 87.509944
+            },
+            {
+              "decodeMs": 308.9,
+              "firstMs": 65.2,
+              "loadMs": 17273.9,
+              "tokens": 28,
+              "tps": 87.406928
+            }
+          ]
+        },
+        "offline": true,
+        "peakTreeBytes": 3228543368
+      },
+      "android": {
+        "device": {
+          "abi": "arm64-v8a",
+          "android": "17",
+          "api": "37",
+          "chrome": "versionName=145.0.7632.218",
+          "configuredMiB": 6144,
+          "density": "Physical density: 420",
+          "memory": "MemTotal:        6063736 kB",
+          "resolution": "Physical size: 1080x2400"
+        },
+        "emulated": true,
+        "engine": "wasm",
+        "fileSHA": "10e6ec95814b9a7311676dcf46a80c785137b75d364278597b754e281f3daf08",
+        "moon": {
+          "maxTPS": 6.796,
+          "medianFirstMs": 1992.5,
+          "medianLoadMs": 38320.2,
+          "medianTPS": 6.796,
+          "minTPS": 6.796,
+          "runs": [
+            {
+              "decodeMs": 5297.5,
+              "firstMs": 1992.5,
+              "loadMs": 38320.2,
+              "tokens": 37,
+              "tps": 6.795658
+            }
+          ]
+        },
+        "offline": true,
+        "peakPSSKiB": 2403588,
+        "prompt": "Why does the Moon have phases? One short sentence."
+      }
+    }
+  },
+  "savedDrop": {
+    "completedStage": 8192,
+    "count": 8478,
+    "csvSHA": "6fe973f9b2bfee582221c759eedb87240ab4ab5d7ea1e14b6fee1f68c6acc147",
+    "f1": 66.779429,
+    "interruptedRows": 286,
+    "role": "Descriptive only. The last 286 records come from an incomplete stage, ordered by source within that stage.",
+    "stageSHA": "572fd790b70e6a0de438e91e79bbf0d07fad82786abe6f9d64ac5af6f9b55cb8",
+    "sumOfCredits": 5661.56,
+    "traceSHA": "2e233e8e6eb93dac8226ed0ae9aadc2d53002a99abfd6122dcbbd8f311c137dd"
+  },
+  "savedAnswers": {
+    "9B": 16496,
+    "4B": 1364
+  }
+}

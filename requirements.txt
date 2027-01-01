@@ -1,0 +1,11 @@
+# CPython 3.13 build, tokenizer and scoring dependencies.
+# No software or dependencies are installed to open the HTML file.
+numpy==2.6.0
+tokenizers==0.23.3
+ziglang==0.15.2
+pyarrow==27.0.0
+scipy==1.18.1
+wasmtime==51.0.0
+mlx==0.33.0
+mlx-lm==0.32.2
+transformers==5.27.1

@@ -1,0 +1,16 @@
+{
+  "model": "GPT-3.5",
+  "source": "OpenAI, GPT-4 Technical Report (March 2023), Table 2, page 7",
+  "url": "https://arxiv.org/pdf/2303.08774v1#page=7",
+  "publisherURL": "https://cdn.openai.com/papers/gpt-4.pdf#page=7",
+  "productContext": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+  "tasks": {
+    "mmlu": {"name": "MMLU", "count": 14042, "shots": 5, "baseline": 70.0, "split": "test", "metric": "accuracy"},
+    "hella": {"name": "HellaSwag", "count": 10042, "shots": 10, "baseline": 85.5, "split": "validation", "metric": "accuracy"},
+    "arc": {"name": "ARC-Challenge", "count": 1172, "shots": 25, "baseline": 85.2, "split": "test", "metric": "accuracy"},
+    "wino": {"name": "WinoGrande", "count": 1267, "shots": 5, "baseline": 81.6, "split": "validation", "metric": "accuracy"},
+    "human": {"name": "HumanEval", "count": 164, "shots": 0, "baseline": 48.1, "split": "test", "metric": "pass@1"},
+    "drop": {"name": "DROP", "count": 9536, "shots": 3, "baseline": 64.1, "split": "dev", "metric": "F1 × 100"},
+    "gsm": {"name": "GSM8K", "count": 1319, "shots": 5, "baseline": 57.1, "split": "test", "metric": "numeric accuracy"}
+  }
+}

@@ -1,0 +1,22 @@
+Pico Pro • Text model and tokenizer
+
+Qwen3.5-{{SIZE}} by the Qwen Team. Copyright 2026 Alibaba Cloud.
+https://huggingface.co/Qwen/Qwen3.5-{{SIZE}}/tree/{{REV}}
+Distributed under the Apache License, Version 2.0, reproduced below.
+
+Pico Pro modifications, December 2026
+We took the text decoder from this checkpoint, omitted the vision tower and
+multi-token prediction module, and rebuilt the tokenizer for a compact
+{{VOCAB}}-entry English-focused vocabulary. All 32 Transformer blocks remain.
+We quantized the main projections to four bits using a signed FP16 scale
+per 64 coefficients, calibrated rounding corrections on WikiText-2 training
+prose and synthetic conversations, and kept the small gate projections and
+normalization parameters at higher precision. A lossless radix-243 coder
+stores these records in the HTML. The attention cache uses FP16. The CPU
+implementation also quantizes linear inputs to int8. Context is 4,096 tokens.
+
+The Pico Pro program derives from the MIT-licensed Pico CD and Chonk code.
+The separate hash-wasm 4.12.0 component provides offline SHA-256 if there
+is no Web Crypto provider for a selected local file. Its license and SHA-256
+notices follow. The model weights in this file come from the Qwen snapshot
+above. There is no external service or additional download.

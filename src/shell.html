@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-edition="pico-pro">
+<head>
+<meta charset="windows-1252">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' data:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#f8f8f5">
+<meta name="color-scheme" content="light">
+<title>{{FILE}}</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%233f50ed' d='M4 1h16l8 8v22H4z'/%3E%3Cpath fill='%23bbc5ff' d='M20 1v9h8z'/%3E%3Cpath stroke='white' stroke-width='3' d='M12 14v6m8-6v6'/%3E%3C/svg%3E">
+<style>{{CSS}}</style>
+</head>
+<body class="loading">
+<noscript><p>Open this file in a browser with JavaScript enabled. Chrome supports direct local loading.</p></noscript>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
+  <symbol id="filemark" viewBox="0 0 32 34">
+    <path d="M4 1h16l9 9v20q0 3-3 3H5q-3 0-3-3V4q0-3 2-3Z" fill="#4355ed"/>
+    <path d="M19 1v7q0 3 3 3h7Z" fill="#c6ceff"/>
+    <path d="M10 15v5m10-5v5" stroke="white" stroke-width="3.3" stroke-linecap="round"/>
+    <path d="M12 24q3 3 6 0" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17c0-3-3.8-3.9-3.8-8a6.8 6.8 0 0 1 13.6 0c0 4.1-3.8 5-3.8 8ZM10 21h4m-2-4v-5l-2-2m2 2 2-2"/></symbol>
+  <symbol id="send" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+  <symbol id="offline" viewBox="0 0 24 24"><path d="M2 3l20 18M2 8q1-1 3-2m4.5-1.6A15.5 15.5 0 0 1 22 8M5 12a11 11 0 0 1 4-2m5.5-.5q3 .7 4.5 2.5M8.5 16a5 5 0 0 1 5.5-1m-2 5h.2"/></symbol>
+</svg>
+<header>
+  <div class="brand"><svg class="file" aria-hidden="true"><use href="#filemark"/></svg>Pico<span>&nbsp;Pro</span></div>
+  <div class="tools">
+    <span id="connection"><i></i><span>Local only</span></span>
+    <button id="new" type="button" aria-label="New chat" title="New chat (⌘ K)"><svg class="icon"><use href="#plus"/></svg><span>New chat</span></button>
+    <button id="details" type="button" title="About this file" aria-label="About this file"><svg class="icon"><use href="#info"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <div id="home">
+    <div class="illustration" aria-hidden="true">
+      <svg class="mascot" viewBox="0 0 210 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="106" cy="139" rx="60" ry="5" fill="#242333" opacity=".10"/>
+        <g class="pico">
+          <g stroke="#191a25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M86 111l-3 17m40-17 3 17"/>
+            <path d="M83 125c-8-4-17 1-17 7q0 2 3 2h16zM126 125c8-4 17 1 17 7q0 2-3 2h-16z" fill="#191a25"/>
+            <path d="M61 74q-20 1-20 21m102-23q19 1 24-19"/>
+            <g transform="translate(29 86) rotate(-12)">
+              <path d="M3-34H24L7-6H23L-12 33L-3 5H-20Z" fill="#e08520" stroke-width="3.2" stroke-linejoin="round"/>
+              <path d="M0-37H21L4-9H20L-15 30L-6 2H-23Z" fill="#ffcf4e" stroke-width="3.2" stroke-linejoin="round"/>
+              <path d="M2-32H11L-8-4H-14Z" fill="#fff1b1" stroke="none"/>
+            </g>
+            <path d="M50 86q-9 0-9 9 0 9 8 10 5 0 5-5 7 1 7-6-1-8-11-8Z" fill="#fffdf8" stroke-width="3.1"/>
+            <path d="M54 100q-3-1-3-5" stroke-width="2.1"/>
+            <g class="hand" stroke-width="3.4" fill="#fffdf8">
+              <path d="M158 55q-7-4-9-11-1-6 4-6l6 4-1-13q0-6 5-5 4 0 4 10l5-10q4-6 8 0 2 3-4 14l6-3q7-3 6 4-2 7-10 14-10 9-20 2Z"/>
+              <path d="M159 42q6 1 6 6" fill="none" stroke-width="2.7"/>
+            </g>
+          </g>
+          <g transform="rotate(-6 102 73)" stroke="#191a25" stroke-linejoin="round">
+            <path d="M68 20h50l27 28v64q0 8-8 8H68q-8 0-8-8V28q0-8 8-8Z" fill="#2633ab" stroke-width="3.6"/>
+            <path d="M66 14h49l26 27v63q0 8-8 8H66q-8 0-8-8V22q0-8 8-8Z" fill="#475af3" stroke-width="3.6"/>
+            <path d="M114 15v20q0 8 8 8h18Z" fill="#b9c5ff" stroke-width="3.5"/>
+            <path d="M66 28v-4q0-2 3-2h22" stroke="#8b9bff" stroke-width="3.2" stroke-linecap="round"/>
+            <g stroke="none" fill="#fff">
+              <g class="eyes"><rect x="78" y="54" width="9" height="19" rx="4.5"/><rect x="110" y="54" width="9" height="19" rx="4.5"/></g>
+              <path d="M89 80q10 12 20 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <path d="M73 77h7m37 0h7" stroke="#ffb5a0" stroke-width="3.8" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g stroke="#242532" stroke-width="3.4" stroke-linecap="round"><path d="m36 40-9-3m14-7-5-9m149-3 6-7m1 18 10-1"/></g>
+      </svg>
+    </div>
+    <h1>I live in <span>this file.</span></h1>
+    <p class="intro">{{PARAMS}} billion parameters. {{GB}} GB. Works offline.</p>
+  </div>
+  <div id="thread" hidden tabindex="0" aria-label="Conversation">
+    <div id="messages" role="log" aria-live="off"></div>
+  </div>
+  <div id="dock">
+    <div id="download" hidden>
+      <button id="startDownload" type="button">Choose {{FILE}}</button>
+      <p id="downloadNote">Select this same file so the browser can read it in small pieces. It stays on your device.</p>
+      <input id="saved" type="file" hidden>
+    </div>
+    <div id="compose">
+      <textarea id="input" rows="1" autocomplete="off" autocapitalize="sentences" spellcheck="false"
+        enterkeyhint="send" aria-label="Message Pico" placeholder="Ask me anything…" maxlength="48000"></textarea>
+      <div class="controls">
+        <button id="think" aria-pressed="false" title="Allow extra time to think. If time runs out, Pico switches to a direct reply."><svg class="icon"><use href="#bulb"/></svg>Think</button>
+        <span class="modelName">Qwen3.5 · {{PARAMS}}B</span>
+        <button id="submit" class="send" aria-label="Send message" title="Send (Enter)" disabled>
+          <svg class="icon"><use href="#send"/></svg><i></i>
+        </button>
+      </div>
+    </div>
+    <div id="load">
+      <div class="track" role="progressbar" aria-label="Loading the model" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div></div></div>
+      <div class="load-label"><span id="stage">Opening the file…</span><span id="percent">0%</span></div>
+    </div>
+    <div id="examples" hidden>
+      <button data-prompt="Roast me in one line for putting an entire AI chatbot into an HTML file.">Roast me</button>
+      <button data-prompt="Give me one clever logic puzzle. Wait for my guess before revealing the answer.">Puzzle me</button>
+      <button data-prompt="Write a very short ghost story in exactly three sentences.">Ghost story</button>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <button id="fallback" hidden type="button">Reload in CPU mode</button>
+    <div id="usage" hidden><span><span class="desktop-hint">Shift + Enter for a new line</span><span class="phone-hint">On this device</span></span><span id="tokens"></span></div>
+  </div>
+</main>
+<footer><span id="foot">WebGPU</span><span>Chats stay in this tab.</span></footer>
+<div id="announce" class="sr" role="status"></div>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <div class="dialogHead"><h2 id="aboutTitle">Inside {{FILE}}</h2><button id="closeAbout" aria-label="Close"><svg class="icon"><use href="#close"/></svg></button></div>
+  <div class="dialogBody">
+    <p>One file holds the model, tokenizer and both engines. Pico uses WebGPU when available and can run on the CPU with WebAssembly.</p>
+    <dl>
+      <div><dt>Model</dt><dd>Qwen3.5 · {{PARAMS}}B · 4-bit</dd></div>
+      <div><dt>File size</dt><dd id="exact"></dd></div>
+      <div><dt>Source</dt><dd>Qwen3.5-{{SIZE}} · text only</dd></div>
+      <div><dt>Context</dt><dd>4,096 tokens</dd></div>
+      <div><dt>Load time</dt><dd id="timing">Loading…</dd></div>
+      <div id="latency" hidden><dt>First token</dt><dd id="firstToken"></dd></div>
+      <div><dt>Inference</dt><dd id="gpu">Detecting…</dd></div>
+    </dl>
+    <p>This English-focused edition keeps all 32 text layers and {{VOCAB}} vocabulary entries. The simplified vocabulary can make other languages less reliable. Replies can be wrong. New chat clears the conversation.</p>
+    <p>Think allows more time on hard questions. If you tap Answer now or the thinking budget runs out, Pico starts a direct reply.</p>
+    <p>Everything runs locally. Closing this tab erases the chat. Large files can exceed the memory available to a mobile browser.</p>
+    <details><summary>Licenses and credits</summary><pre>{{NOTICES}}</pre></details>
+  </div>
+</dialog>
+<script>{{JS}}</script>

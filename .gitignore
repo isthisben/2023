@@ -1,0 +1,16 @@
+node_modules/
+.cache/
+artifacts/
+dist/
+*.safetensors
+*.gguf
+*.mp4
+*.mov
+*.webm
+__pycache__/
+.venv/
+.DS_Store
+
+models/
+
+chatgpt-2023*.html

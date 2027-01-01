@@ -1,0 +1,20 @@
+{
+  "name": "pico-pro-local",
+  "version": "1.0.0",
+  "description": "A self-contained local language model with a WebGPU runtime in one HTML document",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "1.66.1"
+  },
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "test": "node test/tokenizer.mjs",
+    "test:chat": "node test/chat.mjs dist/Pico-Pro-4B.html .cache/4B/chat.json",
+    "test:integrity": "node test/roundtrip.mjs 4B",
+    "test:integrity:large": "node test/roundtrip.mjs 9B"
+  }
+}

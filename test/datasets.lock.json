@@ -1,0 +1,86 @@
+{
+  "arc-train.parquet": {
+    "repo": "allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "path": "ARC-Challenge/train-00000-of-00001.parquet",
+    "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb"
+  },
+  "arc-test.parquet": {
+    "repo": "allenai/ai2_arc",
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "path": "ARC-Challenge/test-00000-of-00001.parquet",
+    "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+  },
+  "mmlu-dev.parquet": {
+    "repo": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "path": "all/dev-00000-of-00001.parquet",
+    "sha256": "2b19bde1ed8ca6b482fb283abc90e8e0d9d228947029c0b91795d64b28b3bc3f"
+  },
+  "mmlu-validation.parquet": {
+    "repo": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "path": "all/validation-00000-of-00001.parquet",
+    "sha256": "66cdf0b090ccb657d18d13cd81e31fdc55c3467da9642ffb178653268a97c8ef"
+  },
+  "mmlu-test.parquet": {
+    "repo": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "path": "all/test-00000-of-00001.parquet",
+    "sha256": "74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7"
+  },
+  "wino-train.parquet": {
+    "repo": "allenai/winogrande",
+    "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "path": "winogrande_xl/train-00000-of-00001.parquet",
+    "sha256": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399"
+  },
+  "wino-validation.parquet": {
+    "repo": "allenai/winogrande",
+    "revision": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+    "path": "winogrande_xl/validation-00000-of-00001.parquet",
+    "sha256": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+  },
+  "hella-train.parquet": {
+    "repo": "Rowan/hellaswag",
+    "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "path": "data/train-00000-of-00001.parquet",
+    "sha256": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02"
+  },
+  "hella-validation.parquet": {
+    "repo": "Rowan/hellaswag",
+    "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+    "path": "data/validation-00000-of-00001.parquet",
+    "sha256": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+  },
+  "gsm-train.parquet": {
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "path": "main/train-00000-of-00001.parquet",
+    "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+  },
+  "gsm-test.parquet": {
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "path": "main/test-00000-of-00001.parquet",
+    "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+  },
+  "human-test.parquet": {
+    "repo": "openai/openai_humaneval",
+    "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+    "path": "openai_humaneval/test-00000-of-00001.parquet",
+    "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+  },
+  "drop-train.parquet": {
+    "repo": "ucinlp/drop",
+    "revision": "95cda593fae71b60b5b19f82de3fcf3298c1239c",
+    "path": "data/train-00000-of-00001.parquet",
+    "sha256": "abb5e578c2156a61f83b56c066a922ec1c7c5140638a3f0f2a7c348fafe1cb35"
+  },
+  "drop-validation.parquet": {
+    "repo": "ucinlp/drop",
+    "revision": "95cda593fae71b60b5b19f82de3fcf3298c1239c",
+    "path": "data/validation-00000-of-00001.parquet",
+    "sha256": "7f9a3bdbb1b5909abfa25cbab693f89f47568c98e6e03473500d604f044c8f68"
+  }
+}
